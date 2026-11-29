@@ -1,0 +1,14 @@
+# SQLite database created when the app runs
+*.db
+*.sqlite3
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments and editor files
+.venv/
+venv/
+.vscode/
+.DS_Store
